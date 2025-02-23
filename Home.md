@@ -13,5 +13,6 @@
     mountFsTab = false
     
     ```
+* Integrate docker with ubuntu distro
 * start docker compose inside wsl (must inside wsl)
 
