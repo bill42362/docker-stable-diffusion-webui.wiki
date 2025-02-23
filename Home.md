@@ -1,0 +1,14 @@
+## How do I solve folder `/data` permission issue on Windows 10 (NTFS)
+* Use WSL 2
+* Install Ubuntu-20.4 from Windows store
+* set ubuntu as default wsl distro instead of `docker-desktop`
+* enter wsl enviroment and add `[automount]`content into `/etc/wsl.conf`
+  * automount content:
+    ```
+    [automount]
+    enabled = true
+    options = "metadata,"
+    mountFsTab = false
+    
+    ```
+
